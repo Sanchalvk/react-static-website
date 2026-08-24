@@ -2,7 +2,7 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-
+ok
 import { ogProfileSnapshot } from './og-profile.mjs';
 
 const root = process.cwd();
