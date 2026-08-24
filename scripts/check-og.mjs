@@ -13,7 +13,7 @@ const [image, metadata, profile, generatorSource] = await Promise.all([
   readFile(join(root, 'src', 'data', 'profile.json'), 'utf8').then(JSON.parse),
   readFile(join(root, 'scripts', 'generate-og.mjs'), 'utf8'),
 ]);
-
+ 
 if (
   image.length < 24 ||
   image.readUInt32BE(0) !== 0x89504e47 ||
