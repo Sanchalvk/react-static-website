@@ -2,7 +2,7 @@
 
 Guidance for AI coding agents working on this Next.js personal portfolio site.
 
-## Quick Commands
+## Quick Commands sanchal
 
 ```bash
 npm run dev          # Start dev server (localhost:3000)
